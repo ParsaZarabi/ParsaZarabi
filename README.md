@@ -14,6 +14,9 @@
   <a href="https://github.com/ParsaZarabi">
     <img src="https://img.shields.io/badge/GitHub-ParsaZarabi-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/parsazarabian/">
+    <img src="https://img.shields.io/badge/LinkedIn-parsazarabian-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://twitter.com/ParsaZarabi">
     <img src="https://img.shields.io/badge/X-@ParsaZarabi-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
   </a>
@@ -116,8 +119,8 @@ spec:
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=ParsaZarabi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true" alt="Parsa's GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaZarabi&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Top Languages" />
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=ParsaZarabi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true" alt="Parsa's GitHub Stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ParsaZarabi&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Top Languages" />
 
 <br />
 
@@ -159,12 +162,17 @@ spec:
 
 **🐧 Linux · 🐳 Containers · ☸️ Kubernetes · 📈 Observability**
 
-<!-- Uncomment and add your LinkedIn URL when ready! -->
-<!--
-<a href="https://www.linkedin.com/in/YOUR-USERNAME/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
--->
+<p>
+  <a href="https://www.linkedin.com/in/parsazarabian/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ParsaZarabi">
+    <img src="https://img.shields.io/badge/GitHub-ParsaZarabi-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://twitter.com/ParsaZarabi">
+    <img src="https://img.shields.io/badge/X-@ParsaZarabi-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
 
 *If any of my labs or infrastructure stacks helped you, consider giving them a ⭐*
 
